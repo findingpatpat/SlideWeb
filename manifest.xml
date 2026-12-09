@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OfficeApp xmlns="http://schemas.microsoft.com/office/appforoffice/1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="ContentApp">
+<Id>6a31a859-63a2-4bc4-9a8c-27576af76b31</Id><Version>1.0.1.0</Version><ProviderName>SlideWeb</ProviderName><DefaultLocale>en-US</DefaultLocale><DisplayName DefaultValue="SlideWeb"/><Description DefaultValue="Embed compatible live websites in PowerPoint."/><Hosts><Host Name="Presentation"/></Hosts><DefaultSettings><SourceLocation DefaultValue="https://findingpatpat.github.io/SlideWeb/index.html"/><RequestedWidth>800</RequestedWidth><RequestedHeight>450</RequestedHeight></DefaultSettings><Permissions>ReadWriteDocument</Permissions>
+</OfficeApp>
